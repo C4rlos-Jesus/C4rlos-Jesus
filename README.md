@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-  <a href="www.linkedin.com/in/carlos-jesús-18b878455/" target="_blank">
+  <a href="https://www.linkedin.com/in/carlos-jes%C3%BAs-18b878455/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:carlosjisus459@gmail.com">
@@ -30,7 +30,8 @@
   <p>• 🎓 Studying <b>Higher Technician in Multiplatform Application Development (DAM)</b>.</p>
   <p>• 🌍 Completed <b>SMR internship in Portugal</b> configuring <b>Cisco routers & switches</b>.</p>
   <p>• 💻 Coding with <b>Java, JavaScript, HTML5 & CSS3</b>.</p>
-  <p>• 📫 Contact: <b>tu-correo@ejemplo.com</b></p>
+  <p>• 🎯 Open to: <b>FCT / Dual Internships & Junior Developer roles</b>.</p>
+  <p>• 📫 Contact: <b>carlosjisus459@gmail.com</b></p>
 </div>
 
 <br>
@@ -82,6 +83,7 @@
   </table>
 </div>
 
+<!-- PIE CON EFECTO DE ESCRITURA Y ONDA INFERIOR -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1500&color=94A3B8&center=true&vCenter=true&width=650&lines=Building+multiplatform+apps+%26+solid+networks;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Footer Typing" />
   <br><br>
