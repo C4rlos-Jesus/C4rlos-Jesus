@@ -4,12 +4,14 @@
 </div>
 
 <p align="center">
-  <img src="https://gpvc.arturio.dev/C4rlosJesus" alt="Profile views" />
   <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:tu-correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/C4rlosJesus" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-C4rlosJesus-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -58,18 +60,6 @@
 </div>
 
 ---
-
-<!-- ESTADÍSTICAS Y GRÁFICO DE ACTIVIDAD -->
-<div align="center">
-  <h3>📊 GitHub Stats & Activity</h3>
-  <br>
-  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=C4rlosJesus&show_icons=true&theme=slateorange&title_color=f34213&text_color=0c0c0c&icon_color=0c0c0c&locale=en&hide_border=true&bg_color=bbb8b2" alt="GitHub Stats" />
-  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs?username=C4rlosJesus&show_icons=true&theme=slateorange&title_color=f34213&text_color=0c0c0c&icon_color=0c0c0c&layout=compact&hide_border=true&bg_color=bbb8b2" alt="Top Languages" />
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=C4rlosJesus&theme=react-dark&hide_border=true&area=true" width="85%" alt="Activity Graph" />
-</div>
-
-<br>
 
 <!-- PIE CON EFECTO DE ESCRITURA -->
 <div align="center">
