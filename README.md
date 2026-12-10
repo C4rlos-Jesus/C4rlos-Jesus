@@ -9,10 +9,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN/" target="_blank">
+  <a href="www.linkedin.com/in/carlos-jesús-18b878455/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tu-correo@ejemplo.com">
+  <a href="mailto:carlosjisus459@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/C4rlosJesus" target="_blank">
@@ -82,7 +82,6 @@
   </table>
 </div>
 
-<!-- PIE CON EFECTO DE ESCRITURA Y ONDA INFERIOR -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1500&color=94A3B8&center=true&vCenter=true&width=650&lines=Building+multiplatform+apps+%26+solid+networks;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Footer Typing" />
   <br><br>
