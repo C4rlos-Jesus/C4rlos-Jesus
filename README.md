@@ -1,3 +1,8 @@
+<!-- ONDA SUPERIOR DECORATIVA -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:1E293B&height=120&section=header" width="100%" alt="Header Wave" />
+</div>
+
 <!-- CABECERA ANIMADA -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi+%F0%9F%91%8B%2C+I'm+Carlos+Jesus;DAM+Multiplatform+Developer+%F0%9F%9A%80;Cisco+Networking+%26+IT+Systems+%F0%9F%8C%90" alt="Carlos Jesus Banner" />
@@ -59,9 +64,27 @@
   <img src="https://img.shields.io/static/v1?label=&message=GITHUB&color=%23181717&style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </div>
 
----
+<br>
 
-<!-- PIE CON EFECTO DE ESCRITURA -->
+<!-- BLOQUE DECORATIVO DE ENFOQUE -->
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <h4>💻 Software & Web (DAM)</h4>
+        <p>Object-oriented programming in <b>Java</b> and interactive interfaces with <b>JavaScript, HTML5 & CSS3</b>.</p>
+      </td>
+      <td align="center" width="50%">
+        <h4>🌐 Networking & Systems (SMR)</h4>
+        <p>Hands-on <b>Cisco</b> router & switch configuration from my internship in <b>Portugal</b>, plus <b>Linux</b> & <b>Git</b>.</p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<!-- PIE CON EFECTO DE ESCRITURA Y ONDA INFERIOR -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1500&color=94A3B8&center=true&vCenter=true&width=650&lines=Building+multiplatform+apps+%26+solid+networks;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Footer Typing" />
+  <br><br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:0EA5E9&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
