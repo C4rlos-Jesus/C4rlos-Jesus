@@ -1,40 +1,42 @@
+<img align="right" src="https://raw.githubusercontent.com/gabrlcj/gabrlcj/2aa161dfb942e25ec84396721837dfccc98e08f2/Illustration.svg" alt="Illustration" width="430"/>
+    
+<h1 align="left">Hi 👋🏽, I'm Carlos Jesus</h1>
+
+![Profile views](https://gpvc.arturio.dev/C4rlosJesus)
+
+<h3 align="left">DAM Student & IT Networking Technician 🚀</h3>
+
+<div align="left">
+    <h3>👨🏽‍💻 About me:</h3>
+    <p>• 📚 Currently studying: <b>Multiplatform Application Development (DAM).</b></p>
+    <p>• 🌍 Experience: <b>SMR internship in Portugal configuring Cisco routers & switches.</b></p>
+    <p>• 💻 Tech Stack: <b>Java, JavaScript, HTML5, CSS3 & Networking.</b></p>
+    <p>• 📫 How to reach me: <b>tu-correo@ejemplo.com</b></p>
+</div><br>
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Carlos+Jesus;DAM+Developer+%7C+Cisco+Networking" alt="Carlos Jesus" />
+    <img height="155em" src="https://github-readme-stats.vercel.app/api?username=C4rlosJesus&show_icons=true&theme=slateorange&title_color=f34213&text_color=0c0c0c&icon_color=0c0c0c&locale=en&hide_border=true&bg_color=bbb8b2" alt="Stats" />
+    <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs?username=C4rlosJesus&show_icons=true&theme=slateorange&title_color=f34213&text_color=0c0c0c&icon_color=0c0c0c&layout=compact&hide_border=true&bg_color=bbb8b2" alt="Top Languages" />
+</div>
+    
+---
+
+<div>
+  <h3>🧰 Languages & Tools:</h3><br>
+  <img src="https://img.shields.io/static/v1?label=&message=JAVA&color=%23ED8B00&style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/static/v1?label=&message=JAVASCRIPT&color=%23F7DF1E&style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/static/v1?label=&message=HTML5&color=%23E34F26&style=for-the-badge&logo=html5&logoColor=whitesmoke" alt="HTML5">
+  <img src="https://img.shields.io/static/v1?label=&message=CSS3&color=%231572B6&style=for-the-badge&logo=css3&logoColor=whitesmoke" alt="CSS3">
   <br><br>
-  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
-  </a>
-  <a href="mailto:tu-correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=maildotru&logoColor=58A6FF" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=C4rlosJesus&label=VIEWS&color=161B22&labelColor=0D1117&style=flat-square" alt="Views" />
+  <img src="https://img.shields.io/static/v1?label=&message=CISCO&color=%231BA0D7&style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco">
+  <img src="https://img.shields.io/static/v1?label=&message=GIT&color=%23F05032&style=for-the-badge&logo=git&logoColor=whitesmoke" alt="Git">
+  <img src="https://img.shields.io/static/v1?label=&message=GITHUB&color=%23181717&style=for-the-badge&logo=github&logoColor=whitesmoke" alt="GitHub">
+  <img src="https://img.shields.io/static/v1?label=&message=LINUX&color=%23FCC624&style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
 </div>
 
-<br>
+---
 
-### About
-* **DAM** student focused on multiplatform and web development.
-* **SMR** internship in **Portugal** configuring **Cisco** routers and switches.
-
-<br>
-
-### Stack
-**Code**  
-![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=E6EDF3)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=E6EDF3)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E6EDF3)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=E6EDF3)
-
-**Networks & Tools**  
-![Cisco](https://img.shields.io/badge/Cisco-161B22?style=flat-square&logo=cisco&logoColor=E6EDF3)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=E6EDF3)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3)
-
-<br>
-
-### Activity
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=C4rlosJesus&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" height="150" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=C4rlosJesus&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" height="150" alt="Languages" />
+<div>
+  <h3>📱 Social Media:</h3><br>
+  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN/" target="_blank"><img src="https://img.shields.io/static/v1?label=&message=Linkedin&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=whitesmoke" alt="Linkedin"></a>
 </div>
